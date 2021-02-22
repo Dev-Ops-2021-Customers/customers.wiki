@@ -1,0 +1,28 @@
+Lists our notes from the first team meeting.
+
+**Setup**
+* Vagrantfile (As a team)
+* Readme file (Done)
+* Git ignore (Done)
+* Setup.cfg (To Assign)
+* Models.py (To Assign)
+* Test_XXX.py (To Assign)
+* Roots.py (To Assign)
+* Database setup (To Assign)
+* Write & Run test cases (Likely part of API stories)
+
+**APIs**
+* List resources (Mike)
+* Read a resource (Kelly)
+* Create a resource (Stephanie)
+* Update a resource (Danielle)
+* Delete a resource (Pegah)
+* Microservice URL info (TO ASSIGN)
+
+**Customer Details**
+* First Name
+* Last Name
+* Address
+* Username
+* Password
+* Payment Info (CC)
