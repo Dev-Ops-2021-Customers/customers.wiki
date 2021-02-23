@@ -13,7 +13,7 @@ Lists our notes from the first team meeting.
 
 **APIs**
 * List resources (Mike)
-* Read a resource (Kelly)
+* Read a resource (Kelly); done
 * Create a resource (Stephanie)
 * Update a resource (Danielle); done
 * Delete a resource (Pegah)
